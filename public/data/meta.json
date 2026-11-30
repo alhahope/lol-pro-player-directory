@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-29T09:23:59.283Z",
+  "generatedAt": "2026-11-30T10:33:47.603Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
     "ok": true,
-    "message": "已从 Leaguepedia 更新 20,890 条选手记录。"
+    "message": "已从 Leaguepedia 更新 20,889 条选手记录。"
   },
   "summary": {
-    "total": 20890,
-    "active": 9083,
-    "retired": 11807,
+    "total": 20889,
+    "active": 9079,
+    "retired": 11810,
     "countries": 127,
-    "teams": 825,
+    "teams": 824,
     "personalities": 1943
   },
   "facets": {
@@ -790,7 +790,6 @@
       "Seoul Neon",
       "Seven Dark",
       "Seven Dark Academy",
-      "Shadow Battlica",
       "Shadow Bloom",
       "Shadow Corp",
       "Shark Attack",
