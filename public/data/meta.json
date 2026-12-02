@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:04:06.308Z",
+  "generatedAt": "2026-12-02T23:20:50.184Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
@@ -11,7 +11,7 @@
     "active": 9076,
     "retired": 11815,
     "countries": 127,
-    "teams": 822,
+    "teams": 821,
     "personalities": 1943
   },
   "facets": {
@@ -605,7 +605,6 @@
       "Meebo's Weebos",
       "Melon Milk Lifestyle",
       "Member of Advisory Board LCK CL",
-      "Mental Rush",
       "MHSC Esport",
       "Miami University",
       "Miau",
