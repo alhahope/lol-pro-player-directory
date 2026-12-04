@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-02T23:20:50.184Z",
+  "generatedAt": "2026-12-04T02:31:30.510Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
     "ok": true,
-    "message": "已从 Leaguepedia 更新 20,891 条选手记录。"
+    "message": "已从 Leaguepedia 更新 20,892 条选手记录。"
   },
   "summary": {
-    "total": 20891,
-    "active": 9076,
-    "retired": 11815,
+    "total": 20892,
+    "active": 9074,
+    "retired": 11818,
     "countries": 127,
     "teams": 821,
-    "personalities": 1943
+    "personalities": 1944
   },
   "facets": {
     "roles": [
@@ -653,7 +653,6 @@
       "Ninjas in Pyjamas.CN",
       "NLE Kittens",
       "No Need Orga",
-      "Nocturne Gale",
       "Nongshim Esports Academy",
       "Nongshim RedForce",
       "Nongshim RedForce Academy",
@@ -796,6 +795,7 @@
       "Sheep Esports Brazil",
       "Shifters",
       "Shopify Rebellion",
+      "Shopify Rebellion Academy",
       "Siena Heights University",
       "SillySilly Gaming",
       "Simon Fraser University",
