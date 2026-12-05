@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:31:30.510Z",
+  "generatedAt": "2026-12-05T09:45:29.381Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
@@ -8,10 +8,10 @@
   },
   "summary": {
     "total": 20892,
-    "active": 9074,
-    "retired": 11818,
+    "active": 9072,
+    "retired": 11820,
     "countries": 127,
-    "teams": 821,
+    "teams": 820,
     "personalities": 1944
   },
   "facets": {
@@ -292,7 +292,6 @@
       "Citadel Gaming",
       "Clã NKZ Raccoons",
       "Clã NKZ Reapers",
-      "Clã NKZ Revengers",
       "Clã NKZ VÓRAX",
       "Cleary University",
       "Cleveland State University",
