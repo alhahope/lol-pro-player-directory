@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-05T09:45:29.381Z",
+  "generatedAt": "2026-12-06T09:27:20.541Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
     "ok": true,
-    "message": "已从 Leaguepedia 更新 20,892 条选手记录。"
+    "message": "已从 Leaguepedia 更新 20,894 条选手记录。"
   },
   "summary": {
-    "total": 20892,
-    "active": 9072,
-    "retired": 11820,
+    "total": 20894,
+    "active": 9077,
+    "retired": 11817,
     "countries": 127,
-    "teams": 820,
-    "personalities": 1944
+    "teams": 819,
+    "personalities": 1945
   },
   "facets": {
     "roles": [
@@ -717,7 +717,6 @@
       "Pratt Community College",
       "Prime Academy",
       "Priority",
-      "Project Conquerors",
       "Project Conquerors Athena",
       "Prosperity Esports",
       "Pulse Star",
