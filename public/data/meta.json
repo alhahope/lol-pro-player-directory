@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-06T09:27:20.541Z",
+  "generatedAt": "2026-12-07T10:30:22.198Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
     "ok": true,
-    "message": "已从 Leaguepedia 更新 20,894 条选手记录。"
+    "message": "已从 Leaguepedia 更新 20,898 条选手记录。"
   },
   "summary": {
-    "total": 20894,
-    "active": 9077,
-    "retired": 11817,
+    "total": 20898,
+    "active": 9070,
+    "retired": 11828,
     "countries": 127,
-    "teams": 819,
+    "teams": 820,
     "personalities": 1945
   },
   "facets": {
@@ -196,7 +196,7 @@
       "7REX",
       "9Gaming",
       "9z Globant",
-      "AaB Esport",
+      "AaB Unsealed",
       "Absolved",
       "Abstract (Brazilian Team)",
       "Abyssal Denmark",
@@ -945,6 +945,7 @@
       "V3 Esports",
       "Valerion",
       "Valkiria's Thunder",
+      "Valkiria's Vikings",
       "Vancouver Impact",
       "VARREL YOUTH",
       "Vasco E-Sports",
