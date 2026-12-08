@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-07T10:30:22.198Z",
+  "generatedAt": "2026-12-08T12:20:58.067Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
     "ok": true,
-    "message": "已从 Leaguepedia 更新 20,898 条选手记录。"
+    "message": "已从 Leaguepedia 更新 20,897 条选手记录。"
   },
   "summary": {
-    "total": 20898,
+    "total": 20897,
     "active": 9070,
-    "retired": 11828,
+    "retired": 11827,
     "countries": 127,
-    "teams": 820,
+    "teams": 819,
     "personalities": 1945
   },
   "facets": {
@@ -720,7 +720,6 @@
       "Project Conquerors Athena",
       "Prosperity Esports",
       "Pulse Star",
-      "Purdue University",
       "Purdue University Northwest",
       "PvB (Swiss Team)",
       "Pyramid IV Esports",
