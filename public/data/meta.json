@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:35:55.591Z",
+  "generatedAt": "2026-12-10T15:58:00.041Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
@@ -8,10 +8,10 @@
   },
   "summary": {
     "total": 20897,
-    "active": 9070,
-    "retired": 11827,
+    "active": 9069,
+    "retired": 11828,
     "countries": 127,
-    "teams": 819,
+    "teams": 818,
     "personalities": 1945
   },
   "facets": {
@@ -551,7 +551,6 @@
       "Leaguepedia",
       "Lenovo Legion Honvéd",
       "Les frères du purgatoire",
-      "Leviatan",
       "LGD Gaming",
       "LGD Gaming Young Team",
       "Liga Ace",
