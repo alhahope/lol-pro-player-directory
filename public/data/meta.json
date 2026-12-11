@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:58:00.041Z",
+  "generatedAt": "2026-12-11T17:06:36.369Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
@@ -8,10 +8,10 @@
   },
   "summary": {
     "total": 20897,
-    "active": 9069,
-    "retired": 11828,
+    "active": 9023,
+    "retired": 11874,
     "countries": 127,
-    "teams": 818,
+    "teams": 816,
     "personalities": 1945
   },
   "facets": {
@@ -347,7 +347,6 @@
       "Domino Computer",
       "Doomed Kings",
       "Dorado Gaming",
-      "Dorado Gaming Black",
       "Dortmund eSports",
       "Dplus Kia",
       "Dplus Kia Challengers",
@@ -529,6 +528,7 @@
       "Kawaii Kiwis",
       "Keiser University",
       "Kent State University",
+      "Keyd Stars",
       "KH Tech",
       "KIA.eSuba Academy",
       "KIT SC White",
@@ -867,6 +867,7 @@
       "TeamOrangeGaming Academy",
       "Temple University",
       "Tempo Rush",
+      "TGB Esports",
       "The Agency (North American Team)",
       "The Bandits",
       "The Bandits Prime",
@@ -876,7 +877,6 @@
       "The New Kings",
       "The ParadOx Academy",
       "The Secret Club",
-      "The Six Tung Tung Tung Sahurs",
       "Thời Báo LOL Esports",
       "ThunderTalk Gaming",
       "TITANS",
@@ -957,8 +957,6 @@
       "VfB x Engines Stuttgart",
       "Vietnam Championship Series",
       "Viktus",
-      "Vitality Rising Bees",
-      "Vivo Keyd Stars",
       "VNU Lions",
       "Void Esports",
       "Void Walkers",
