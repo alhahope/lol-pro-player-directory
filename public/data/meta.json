@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-11T17:06:36.369Z",
+  "generatedAt": "2026-12-12T16:03:48.245Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
     "ok": true,
-    "message": "已从 Leaguepedia 更新 20,897 条选手记录。"
+    "message": "已从 Leaguepedia 更新 20,898 条选手记录。"
   },
   "summary": {
-    "total": 20897,
-    "active": 9023,
-    "retired": 11874,
+    "total": 20898,
+    "active": 9017,
+    "retired": 11881,
     "countries": 127,
-    "teams": 816,
+    "teams": 815,
     "personalities": 1945
   },
   "facets": {
@@ -195,7 +195,6 @@
       "6 Coal",
       "7REX",
       "9Gaming",
-      "9z Globant",
       "AaB Unsealed",
       "Absolved",
       "Abstract (Brazilian Team)",
@@ -341,7 +340,6 @@
       "DN SOOPers Challengers",
       "DOCISK",
       "DOCISK Academy",
-      "Docta Esports Club",
       "Docta Liberty",
       "Dominion Goblins",
       "Domino Computer",
@@ -684,6 +682,7 @@
       "Onion Team",
       "Only The Family",
       "Onnei Esports",
+      "OpTic Gaming",
       "Original Gaming",
       "Orion Esport Red",
       "ØTF",
