@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-12T16:03:48.245Z",
+  "generatedAt": "2026-12-13T14:59:58.996Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
     "ok": true,
-    "message": "已从 Leaguepedia 更新 20,898 条选手记录。"
+    "message": "已从 Leaguepedia 更新 20,900 条选手记录。"
   },
   "summary": {
-    "total": 20898,
-    "active": 9017,
-    "retired": 11881,
+    "total": 20900,
+    "active": 9010,
+    "retired": 11890,
     "countries": 127,
-    "teams": 815,
+    "teams": 814,
     "personalities": 1945
   },
   "facets": {
@@ -539,7 +539,6 @@
       "KT Rolster",
       "KT Rolster Academy",
       "KT Rolster Challengers",
-      "Kun Shan Lightning Tiger",
       "L Guide Gaming",
       "Lane Zero Typhoon",
       "Lausanne-Sport Esports",
