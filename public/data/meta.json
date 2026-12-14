@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13T14:59:58.996Z",
+  "generatedAt": "2026-12-14T16:20:13.005Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
     "ok": true,
-    "message": "已从 Leaguepedia 更新 20,900 条选手记录。"
+    "message": "已从 Leaguepedia 更新 20,902 条选手记录。"
   },
   "summary": {
-    "total": 20900,
-    "active": 9010,
+    "total": 20902,
+    "active": 9012,
     "retired": 11890,
     "countries": 127,
     "teams": 814,
