@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:20:13.005Z",
+  "generatedAt": "2026-12-15T20:52:25.754Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
@@ -11,7 +11,7 @@
     "active": 9012,
     "retired": 11890,
     "countries": 127,
-    "teams": 814,
+    "teams": 818,
     "personalities": 1945
   },
   "facets": {
@@ -198,7 +198,7 @@
       "AaB Unsealed",
       "Absolved",
       "Abstract (Brazilian Team)",
-      "Abyssal Denmark",
+      "Abyssalis DK",
       "AceGaming",
       "AceGaming Hearts",
       "Aegis (French Team)",
@@ -418,6 +418,7 @@
       "Fortress Esports",
       "FoxFire (Turkish Team)",
       "FPT University Hochiminh",
+      "Francesinhas",
       "Frank Esports",
       "Frites Esports Club",
       "Frost Tails",
@@ -711,6 +712,7 @@
       "Polar Squad Esports",
       "Polski Hub Esportowy",
       "POWER eSports",
+      "Power Rangers",
       "Pratt Community College",
       "Prime Academy",
       "Priority",
@@ -767,6 +769,7 @@
       "Samsung Morning Stars",
       "San Jose State University",
       "Savannah College of Art and Design",
+      "Sawadika",
       "SBTC Esports",
       "Scald eSports",
       "SDM Tigres",
@@ -883,6 +886,7 @@
       "Top Esports Challenger",
       "Toronto Metropolitan University",
       "TQ DURPA KASHLQ",
+      "Trace Esports",
       "Trident Esports",
       "TSM",
       "Tsunami Studios",
