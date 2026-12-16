@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:52:25.754Z",
+  "generatedAt": "2026-12-16T12:52:29.194Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
@@ -8,8 +8,8 @@
   },
   "summary": {
     "total": 20902,
-    "active": 9012,
-    "retired": 11890,
+    "active": 9011,
+    "retired": 11891,
     "countries": 127,
     "teams": 818,
     "personalities": 1945
