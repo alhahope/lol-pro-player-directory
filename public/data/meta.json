@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:52:29.194Z",
+  "generatedAt": "2026-12-17T07:44:55.938Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
@@ -8,10 +8,10 @@
   },
   "summary": {
     "total": 20902,
-    "active": 9011,
-    "retired": 11891,
+    "active": 9010,
+    "retired": 11892,
     "countries": 127,
-    "teams": 818,
+    "teams": 816,
     "personalities": 1945
   },
   "facets": {
@@ -953,7 +953,6 @@
       "VelbeliKaizokudan",
       "Veni Vidi Vici (Spanish Team)",
       "VentuCorp eSports",
-      "Verdant",
       "VES Japan",
       "VfB eSports",
       "VfB x Engines Stuttgart",
@@ -982,7 +981,6 @@
       "WitchHUB",
       "WLGaming Esports",
       "WLGaming Esports Academy",
-      "Xi Lai Gaming",
       "XV eSports",
       "YaLLa Esports",
       "Yang Dae Pal Korean BBQ Restaurant",
