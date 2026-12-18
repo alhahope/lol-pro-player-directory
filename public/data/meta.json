@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-17T07:44:55.938Z",
+  "generatedAt": "2026-12-18T07:10:47.113Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
     "ok": true,
-    "message": "已从 Leaguepedia 更新 20,902 条选手记录。"
+    "message": "已从 Leaguepedia 更新 20,903 条选手记录。"
   },
   "summary": {
-    "total": 20902,
-    "active": 9010,
+    "total": 20903,
+    "active": 9011,
     "retired": 11892,
     "countries": 127,
-    "teams": 816,
+    "teams": 817,
     "personalities": 1945
   },
   "facets": {
@@ -609,6 +609,7 @@
       "Mighty Eagles",
       "Mighty Meerkats",
       "Milk Esports",
+      "Milk Esports Brazil",
       "Mind Blue eSports",
       "Miracle (North American Team)",
       "Mirage Alliance",
