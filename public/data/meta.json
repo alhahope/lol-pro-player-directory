@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:10:47.113Z",
+  "generatedAt": "2026-12-19T06:56:43.898Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
@@ -11,7 +11,7 @@
     "active": 9011,
     "retired": 11892,
     "countries": 127,
-    "teams": 817,
+    "teams": 818,
     "personalities": 1945
   },
   "facets": {
@@ -573,7 +573,7 @@
       "Lotus (North American Team)",
       "LOUD",
       "Lourdes University",
-      "LUA Gaming",
+      "LUA EClub",
       "Luminosity Gaming",
       "Lund Esports Organization OGs",
       "Lund Esports Organization Zenith",
@@ -766,6 +766,7 @@
       "S5 Esports",
       "s6x sv7n",
       "S8UL Esports",
+      "Saigon Phantom",
       "Saigon Warriors",
       "Samsung Morning Stars",
       "San Jose State University",
