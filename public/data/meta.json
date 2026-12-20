@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-19T06:56:43.898Z",
+  "generatedAt": "2026-12-20T07:03:57.589Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
     "ok": true,
-    "message": "已从 Leaguepedia 更新 20,903 条选手记录。"
+    "message": "已从 Leaguepedia 更新 20,902 条选手记录。"
   },
   "summary": {
-    "total": 20903,
-    "active": 9011,
+    "total": 20902,
+    "active": 9010,
     "retired": 11892,
     "countries": 127,
-    "teams": 818,
+    "teams": 820,
     "personalities": 1945
   },
   "facets": {
@@ -485,6 +485,7 @@
       "Hong Kong Attitude",
       "Hooded",
       "Hooligans",
+      "Hurricane eSports",
       "IFSP Midas",
       "Ilha das Lendas",
       "Illinois State University",
@@ -990,6 +991,7 @@
       "York University",
       "Yumeea",
       "ZEN Esports (Argentinian Team)",
+      "ZEN Esports (Vietnamese Team)",
       "Zena Esports",
       "ZennIT",
       "ZennIT Academy",
