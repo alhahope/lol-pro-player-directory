@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:56:02.623Z",
+  "generatedAt": "2026-12-23T07:49:10.497Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
@@ -8,11 +8,11 @@
   },
   "summary": {
     "total": 20903,
-    "active": 9001,
-    "retired": 11902,
+    "active": 8922,
+    "retired": 11981,
     "countries": 127,
-    "teams": 817,
-    "personalities": 1945
+    "teams": 813,
+    "personalities": 1946
   },
   "facets": {
     "roles": [
@@ -297,7 +297,6 @@
       "Cloud9",
       "CNB e-Sports Club",
       "Colors Esport",
-      "Colossal Gaming",
       "Columbia College",
       "Concordia University, Ann Arbor",
       "Conestoga College",
@@ -358,7 +357,6 @@
       "Durham College",
       "Dusty",
       "Dynasty",
-      "E WIE EINFACH E-SPORTS",
       "Eclipse (Finnish Team)",
       "EDward Gaming",
       "EDward Gaming Youth Team",
@@ -634,7 +632,6 @@
       "Nemcatl E-sports",
       "Neon eSports (Brazilian Team)",
       "Neon Vibes",
-      "New Meta",
       "Next Level Esports",
       "NextGeneration Esports",
       "Nexus Academy",
@@ -669,7 +666,6 @@
       "Observant Force",
       "Odyssey Gaming (Greek Team)",
       "Offline TV",
-      "Oh My God",
       "Oh My God Academy",
       "Ohio Northern University",
       "Ohio State University",
