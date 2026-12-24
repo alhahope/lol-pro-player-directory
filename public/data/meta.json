@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:49:10.497Z",
+  "generatedAt": "2026-12-24T07:51:18.548Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
@@ -8,10 +8,10 @@
   },
   "summary": {
     "total": 20903,
-    "active": 8922,
-    "retired": 11981,
+    "active": 8919,
+    "retired": 11984,
     "countries": 127,
-    "teams": 813,
+    "teams": 811,
     "personalities": 1946
   },
   "facets": {
@@ -378,7 +378,6 @@
       "Espergærde eSport",
       "Espergærde eSport Elite",
       "Esport Factory",
-      "Esprit Shōnen",
       "eStar (Chinese Team)",
       "Estral Esports",
       "eSuba",
@@ -642,7 +641,6 @@
       "Nimborn",
       "Nine Lives Esports",
       "Nine Lives Rising",
-      "Ninjas in Pyjamas.CN",
       "NLE Kittens",
       "No Need Orga",
       "Nongshim Esports Academy",
