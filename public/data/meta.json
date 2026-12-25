@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T07:51:18.548Z",
+  "generatedAt": "2026-12-25T08:04:16.357Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
     "ok": true,
-    "message": "已从 Leaguepedia 更新 20,903 条选手记录。"
+    "message": "已从 Leaguepedia 更新 20,905 条选手记录。"
   },
   "summary": {
-    "total": 20903,
-    "active": 8919,
-    "retired": 11984,
+    "total": 20905,
+    "active": 8923,
+    "retired": 11982,
     "countries": 127,
     "teams": 811,
     "personalities": 1946
@@ -208,6 +208,7 @@
       "AKG",
       "ALMO Players",
       "Alpha Impact",
+      "AMORIS",
       "aNc Outplayed",
       "Ancient Ones",
       "Andromeda Gaming",
@@ -274,7 +275,6 @@
       "Burning Core Toyama",
       "Bushido Wildcats",
       "BvP",
-      "CAG OSAKA",
       "Calamity Esports",
       "Caldya Esport",
       "California State University Fullerton",
