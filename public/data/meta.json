@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:04:16.357Z",
+  "generatedAt": "2026-12-26T07:48:29.372Z",
   "source": "Leaguepedia Players Cargo table",
   "sourceUrl": "https://lol.fandom.com/wiki/Special:CargoTables/Players",
   "status": {
@@ -11,7 +11,7 @@
     "active": 8923,
     "retired": 11982,
     "countries": 127,
-    "teams": 811,
+    "teams": 810,
     "personalities": 1946
   },
   "facets": {
@@ -551,7 +551,6 @@
       "LigaGG",
       "Lightning Esports",
       "Lille Esport",
-      "LIT Team",
       "LNG Academy",
       "LNG Esports",
       "LOADING Gaming",
